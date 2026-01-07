@@ -10,8 +10,11 @@ import * as extensionApi from '@podman-desktop/api';
 export async function activate(extensionContext: ExtensionContext): Promise<void> {
   console.log('starting hello world extension');
 
-  // Create a dialog that says "Hello World" with the extensionApi on load
-  extensionApi.window.showInformationMessage('Hello World from the Podman Desktop Extension!');
+
+  for (const isAdmin of [ false, true ]) {
+    const result = await extensionApi.process.exec('bash', [ '-c', 'echo OK' ], { isAdmin });
+    console.log('==>', isAdmin ? 'admin' : 'non admin', result.stdout);
+  }
 }
 
 // Deactivate the extension
