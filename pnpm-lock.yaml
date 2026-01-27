@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@podman-desktop/api':
-        specifier: 1.24.2
-        version: 1.24.2
+        specifier: 1.25.1
+        version: 1.25.1
       '@types/node':
         specifier: ^24
         version: 24.10.4
@@ -20,8 +20,8 @@ importers:
 
 packages:
 
-  '@podman-desktop/api@1.24.2':
-    resolution: {integrity: sha512-k1q+FpLtuotjsOkiXUlk7EO2FmRsSAehnyyFTZj/9fHUtYVkit7vy4eAHRvt9KqF3Xujm7jqHFNkuJtfdF01kw==}
+  '@podman-desktop/api@1.25.1':
+    resolution: {integrity: sha512-OTsf2q0g5GavfalYFpOtyn8QVVkLKKJOH1zMabqcIK7yTpu093FRCQY/hBdUYx25UyEXhtX4v7QAP0+lc9B+jw==}
 
   '@types/node@24.10.4':
     resolution: {integrity: sha512-vnDVpYPMzs4wunl27jHrfmwojOGKya0xyM3sH+UE5iv5uPS6vX7UIoh6m+vQc5LGBq52HBKPIn/zcSZVzeDEZg==}
@@ -36,7 +36,7 @@ packages:
 
 snapshots:
 
-  '@podman-desktop/api@1.24.2': {}
+  '@podman-desktop/api@1.25.1': {}
 
   '@types/node@24.10.4':
     dependencies:
